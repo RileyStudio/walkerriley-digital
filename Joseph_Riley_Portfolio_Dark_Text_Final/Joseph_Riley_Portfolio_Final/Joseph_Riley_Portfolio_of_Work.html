@@ -1,0 +1,511 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph Riley - Portfolio of Work</title>
+<meta name="author" content="Joseph Michael Riley">
+<meta name="description" content="Walker &amp; Riley Digital Solutions. Portfolio of Work, Volume One, 2026">
+<style>
+:root{ --ink:#15140F; --paper:#F2EEE3; --signal:#E2622A;
+       --mute:#514C42; --rule:rgba(21,20,15,0.16); --rule-d:rgba(242,238,227,0.18); }
+*{ margin:0; padding:0; box-sizing:border-box; }
+@page{ size:8.5in 11in; margin:0; }
+html,body{ background:var(--paper); color:#17150F; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+
+.page{ position:relative; width:8.5in; height:11in; overflow:hidden; background:var(--paper);
+       page-break-after:always; padding:0.80in 0.95in 0.68in 0.95in; }
+.page:last-child{ page-break-after:auto; }
+.dark{ background:var(--ink); color:var(--paper); }
+.dark .rule{ background:var(--rule-d); }
+.dark .label,.dark .folio{ color:rgba(242,238,227,0.82); }
+.anchor{ position:absolute; left:0.95in; right:0.95in; }
+
+.label{ font-family:'Courier New',Consolas,monospace; font-size:7.2pt; letter-spacing:0.20em; text-transform:uppercase;
+        color:var(--mute); font-weight:600; }
+.label--ink{ color:var(--ink); }
+.mono{ font-family:'Courier New',Consolas,monospace; font-size:7.4pt; letter-spacing:0.10em; color:var(--mute); }
+.rule{ height:0.5pt; background:var(--rule); width:100%; }
+.hair{ height:0.5pt; background:var(--signal); width:0.42in; }
+
+h1.display{ font-family:'Avenir Next','Segoe UI',Arial,sans-serif; font-weight:300; font-size:54pt; line-height:1.02; letter-spacing:-0.024em; }
+h2.title{ font-family:'Avenir Next','Segoe UI',Arial,sans-serif; font-weight:300; font-size:30pt; line-height:1.08; letter-spacing:-0.018em; }
+.lede{ font-family:Georgia,'Times New Roman',serif; font-weight:300; font-size:12.6pt; line-height:1.52; color:#27241E; }
+.dark .lede{ color:rgba(242,238,227,0.94); }
+p.body{ color:#211F1A; font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:10.4pt; line-height:1.68; }
+p.body + p.body{ margin-top:0.52em; }
+p.small{ font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:9.5pt; line-height:1.56; color:#302C24; }
+p.small + p.small{ margin-top:0.5em; }
+.statement{ font-family:Georgia,'Times New Roman',serif; font-weight:200; font-size:25pt; line-height:1.34; letter-spacing:-0.005em; }
+.statement em{ font-style:italic; font-weight:300; }
+
+.folio{ position:absolute; left:0.95in; right:0.95in; bottom:0.46in; display:flex;
+        justify-content:space-between; font-family:'Courier New',Consolas,monospace; font-size:6.8pt; letter-spacing:0.16em;
+        text-transform:uppercase; color:var(--mute); }
+.eyebrow{ display:flex; justify-content:space-between; align-items:baseline; padding-bottom:0.10in;
+          border-bottom:0.5pt solid var(--rule); margin-bottom:0.40in; }
+.dark .eyebrow{ border-bottom-color:var(--rule-d); }
+.closer{ padding-top:0.22in; border-top:0.5pt solid var(--rule); display:flex;
+         justify-content:space-between; align-items:flex-end; gap:0.5in; }
+.dark .closer{ border-top-color:var(--rule-d); }
+
+.cols{ display:flex; gap:0.42in; }
+.col{ flex:1; }
+
+.toc-row{ display:flex; align-items:baseline; gap:0.22in; padding:0.115in 0;
+          border-bottom:0.5pt solid var(--rule); }
+.toc-num{ font-family:'Courier New',Consolas,monospace; font-size:7.4pt; letter-spacing:0.12em; color:var(--mute); width:0.30in; }
+.toc-name{ font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:11.4pt; flex:1; }
+.toc-note{ font-family:'Courier New',Consolas,monospace; font-size:6.8pt; letter-spacing:0.14em; text-transform:uppercase; color:var(--mute); }
+
+/* ---- project plate ---- */
+.plate-title{ text-align:center; }
+.plate-title h2{ font-family:'Avenir Next','Segoe UI',Arial,sans-serif; font-weight:300; font-size:29pt; line-height:1.06;
+                 letter-spacing:-0.018em; }
+.plate-tag{ font-family:'Courier New',Consolas,monospace; font-size:7.2pt; letter-spacing:0.22em; text-transform:uppercase;
+            color:var(--mute); margin-top:0.13in; }
+.plate-lede{ font-family:Georgia,'Times New Roman',serif; font-weight:300; font-size:12.4pt; line-height:1.46; color:#27241E;
+             margin:0.22in auto 0 auto; max-width:4.7in; }
+.plate{ text-align:center; display:flex; align-items:center; justify-content:center; overflow:visible; }
+.plate img{ max-width:100%; max-height:100%; width:auto !important; height:auto !important; object-fit:contain; display:block; margin:auto; }
+img{ image-rendering:auto; }
+.brand-logo{ width:auto !important; height:auto !important; max-width:100%; object-fit:contain; display:block; }
+
+.caption{ text-align:center; font-family:'Courier New',Consolas,monospace; font-size:7.0pt; letter-spacing:0.20em;
+          text-transform:uppercase; color:var(--mute); }
+
+.qa{ display:flex; gap:0.28in; padding:0.116in 0; border-top:0.5pt solid var(--rule); }
+.qa-k{ width:1.42in; flex:none; }
+.qa-v{ flex:1; }
+.qa p{ color:#211F1A; font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:9.9pt; line-height:1.60; }
+
+.step{ display:flex; gap:0.30in; padding:0.148in 0; border-top:0.5pt solid var(--rule); }
+.step-n{ font-family:'Courier New',Consolas,monospace; font-size:7.2pt; letter-spacing:0.12em; color:var(--signal);
+         width:0.32in; flex:none; padding-top:0.035in; }
+.step-t{ width:1.72in; flex:none; font-family:'Avenir Next','Segoe UI',Arial,sans-serif; font-weight:400; font-size:10.6pt; letter-spacing:-0.005em; }
+.step-b{ flex:1; }
+
+.role{ padding:0.118in 0; border-top:0.5pt solid var(--rule); }
+.role-head{ display:flex; justify-content:space-between; align-items:baseline; gap:0.3in; }
+.role-org{ font-family:'Avenir Next','Segoe UI',Arial,sans-serif; font-weight:400; font-size:12pt; letter-spacing:-0.008em; }
+.role-title{ font-family:Georgia,'Times New Roman',serif; font-weight:400; font-style:italic; font-size:9.8pt;
+             color:#302C24; margin:0.038in 0 0.062in 0; }
+
+.cert-row{ display:flex; justify-content:space-between; padding:0.088in 0; border-top:0.5pt solid var(--rule); }
+.cert-k{ font-family:'Courier New',Consolas,monospace; font-size:7.0pt; letter-spacing:0.16em; text-transform:uppercase; color:var(--mute); }
+.cert-v{ font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:10.2pt; }
+
+.contact-row{ display:flex; gap:0.28in; padding:0.105in 0; border-top:0.5pt solid var(--rule); }
+.contact-k{ width:1.05in; flex:none; }
+.contact-v{ font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:10.4pt; }
+
+.portrait{ width:1.12in; height:1.12in; border-radius:50%; object-fit:cover; object-position:center 28%;
+           display:block; margin:0.10in auto 0.18in auto; }
+.about-intro{ font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:11.1pt; line-height:1.58; color:#302C24;
+              max-width:4.95in; margin:0 auto 0.34in auto; text-align:center; }
+
+@media screen and (max-width: 900px){
+  body{ overflow-x:auto; }
+  .page{ transform-origin:top left; }
+}
+
+
+/* Final readability pass: text only. Images and layout intentionally untouched. */
+:root{
+  --mute:#292720;
+}
+html,body{ color:#11100D; }
+
+/* Light pages: strong print-safe contrast */
+.page:not(.dark),
+.page:not(.dark) h1,
+.page:not(.dark) h2,
+.page:not(.dark) h3,
+.page:not(.dark) .display,
+.page:not(.dark) .title,
+.page:not(.dark) .plate-title h2,
+.page:not(.dark) .statement,
+.page:not(.dark) .toc-name,
+.page:not(.dark) .step-t,
+.page:not(.dark) .role-org,
+.page:not(.dark) .cert-v,
+.page:not(.dark) .contact-v{
+  color:#11100D !important;
+  opacity:1 !important;
+}
+.page:not(.dark) p,
+.page:not(.dark) .body,
+.page:not(.dark) .small,
+.page:not(.dark) .lede,
+.page:not(.dark) .plate-lede,
+.page:not(.dark) .about-intro,
+.page:not(.dark) .qa p,
+.page:not(.dark) .role-title{
+  color:#171510 !important;
+  opacity:1 !important;
+}
+.page:not(.dark) .label,
+.page:not(.dark) .mono,
+.page:not(.dark) .toc-num,
+.page:not(.dark) .toc-note,
+.page:not(.dark) .plate-tag,
+.page:not(.dark) .caption,
+.page:not(.dark) .cert-k,
+.page:not(.dark) .folio{
+  color:#292720 !important;
+  opacity:1 !important;
+}
+
+/* Dark pages: full, readable off-white */
+.page.dark,
+.page.dark h1,
+.page.dark h2,
+.page.dark h3,
+.page.dark .display,
+.page.dark .title,
+.page.dark .statement,
+.page.dark .plate-title h2,
+.page.dark .toc-name,
+.page.dark .step-t,
+.page.dark .role-org,
+.page.dark .cert-v,
+.page.dark .contact-v{
+  color:#FFFDF7 !important;
+  opacity:1 !important;
+}
+.page.dark p,
+.page.dark .body,
+.page.dark .small,
+.page.dark .lede,
+.page.dark .plate-lede,
+.page.dark .about-intro,
+.page.dark .qa p,
+.page.dark .role-title{
+  color:#F8F4E9 !important;
+  opacity:1 !important;
+}
+.page.dark .label,
+.page.dark .mono,
+.page.dark .toc-num,
+.page.dark .toc-note,
+.page.dark .plate-tag,
+.page.dark .caption,
+.page.dark .cert-k,
+.page.dark .folio{
+  color:#ECE7DA !important;
+  opacity:1 !important;
+}
+
+/* Counteract ultra-light type without changing sizing or placement */
+h1.display,h2.title,.plate-title h2{ font-weight:400 !important; }
+.statement{ font-weight:400 !important; }
+.statement em{ font-weight:400 !important; }
+.lede,.plate-lede{ font-weight:400 !important; }
+</style></head><body><div class="page">
+<div style="display:flex; justify-content:space-between; align-items:flex-start;">
+  <img src="assets/walker-riley.png" class="brand-logo" style="width:1.72in;">
+  <div class="label" style="text-align:right; line-height:2.0;">
+    Portfolio of Work<br>Volume One &nbsp;·&nbsp; 2026
+  </div>
+</div>
+<div class="anchor" style="bottom:2.55in;">
+  <div class="hair" style="width:0.62in; margin-bottom:0.32in;"></div>
+  <h1 class="display">Joseph Riley</h1>
+  <div class="label label--ink" style="margin-top:0.24in; letter-spacing:0.24em;">
+    Digital Marketing Graduate &nbsp;&nbsp;·&nbsp;&nbsp; Product Builder
+  </div>
+  <div class="statement" style="margin-top:0.56in; max-width:5.15in; font-size:22pt;">
+    Building technology that begins with <em>real problems.</em>
+  </div>
+</div>
+<div class="anchor closer" style="bottom:0.72in;">
+  <div>
+    <div class="label label--ink">Builder of thoughtful digital products</div>
+    <div class="label" style="margin-top:0.10in;">Walker &amp; Riley Digital Solutions &nbsp;·&nbsp; Mount Pleasant, Texas</div>
+  </div>
+  <div style="text-align:right;">
+    <img src="assets/qr-wr.png" style="width:0.86in; height:0.86in; display:block; margin-left:auto; object-fit:contain;">
+    <div class="label" style="margin-top:0.09in; font-size:6.4pt;">walkerriley.digital</div>
+  </div>
+</div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">Joseph Riley &nbsp;·&nbsp; Portfolio of Work</div><div class="label">Contents</div></div>
+<div class="cols" style="gap:0.62in;">
+  <div style="width:2.15in; flex:none;">
+    <div class="hair" style="margin-bottom:0.22in;"></div>
+    <p class="small">This document is not a record of employment. It is a record of problems noticed, and what was built in response to them.</p>
+    <p class="small">Every claim inside it is factual and, where possible, checkable. Nothing has been embellished for effect.</p>
+  </div>
+  <div class="col"><div class="toc-row"><div class="toc-num">I</div><div class="toc-name">About Me</div><div class="toc-note">Personal</div></div><div class="toc-row"><div class="toc-num">II</div><div class="toc-name">Professional Philosophy</div><div class="toc-note">Statement</div></div><div class="toc-row"><div class="toc-num">III</div><div class="toc-name">How I Learned to Build</div><div class="toc-note">Journey</div></div><div class="toc-row"><div class="toc-num">IV</div><div class="toc-name">Innovation Portfolio</div><div class="toc-note">Seven Entries</div></div><div class="toc-row"><div class="toc-num">V</div><div class="toc-name">Professional Experience</div><div class="toc-note">Foundation</div></div><div class="toc-row"><div class="toc-num">VI</div><div class="toc-name">Education</div><div class="toc-note">Full Sail University</div></div><div class="toc-row"><div class="toc-num">VII</div><div class="toc-name">Certification</div><div class="toc-note">Google Ads Search</div></div><div class="toc-row"><div class="toc-num">VIII</div><div class="toc-name">Vision</div><div class="toc-note">Forward</div></div><div class="toc-row"><div class="toc-num">IX</div><div class="toc-name">Contact</div><div class="toc-note">Direct</div></div></div>
+</div>
+<div class="folio"><div>Walker &amp; Riley Digital Solutions</div><div>Contents</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">I &nbsp;·&nbsp; About Me</div><div class="label">Personal</div></div>
+<div style="text-align:center; margin-bottom:0.18in;">
+  <img src="assets/portrait.png" class="portrait">
+</div>
+<h2 class="title" style="text-align:center; max-width:5.35in; margin:0 auto 0.34in auto; font-size:25pt; line-height:1.12;">Growing through listening and learning.</h2>
+<p class="about-intro">I grew up in a small East Texas town where technology was not always part of everyday life. I did not begin with a clear roadmap into digital marketing, product design, or software.<br><br>Much of what I know came from teaching myself, asking questions, making mistakes, and learning how to keep moving when the answer was not obvious.</p>
+
+<div style="max-width:6.25in; margin:0 auto;">
+<p class="body" style="font-size:9.9pt; line-height:1.56;">Living with dyslexia taught me early that I sometimes have to approach information differently. Over time, that became one of my strengths. It pushed me to look at problems from multiple angles, simplify complicated ideas, and pay close attention to how people experience information.</p>
+
+<p class="body" style="font-size:9.8pt; line-height:1.52;">For a long time, I believed nobody cared enough but you. Life gradually proved that belief wrong. Friends cared. Mentors cared. My fiancé cared. People showed up, encouraged me, and helped me recognize that growth rarely happens alone. That realization changed how I think about people and how I build.</p>
+
+<p class="body" style="font-size:9.8pt; line-height:1.52;">Today, every project begins with listening. Before I design a product or propose a solution, I want to understand the person experiencing the problem. What are they trying to accomplish? Where are they getting stuck? That approach became the foundation of Walker &amp; Riley Labs. The projects in this portfolio cover different industries and different kinds of problems, but they share one purpose: each began with a real frustration, an unanswered question, or a person who deserved a better experience.</p>
+
+<p class="body" style="font-size:9.8pt; line-height:1.52;">I am completing my Bachelor of Science in Digital Marketing while continuing to study product strategy, branding, user experience, and artificial intelligence. I do not expect to know everything. Every person knows something I do not. Every problem teaches something I need. My responsibility is to listen long enough to learn the difference.</p>
+
+<p class="body" style="font-size:9.8pt; line-height:1.52;">I am looking for an opportunity where I can contribute what I already know while continuing to learn from a strong team. I value curiosity, transparency, thoughtful collaboration, and the courage to improve ideas instead of defending them simply because they are familiar. Most importantly, I want to keep becoming better than the person who began.</p>
+</div>
+
+<div class="anchor closer" style="bottom:0.92in;">
+  <div class="statement" style="font-size:14pt; max-width:4.6in;">
+    Growth rarely happens <em>alone.</em>
+  </div>
+  <div class="label">I</div>
+</div>
+<div class="folio"><div>About Me</div><div>I</div></div>
+</div><div class="page dark">
+<div class="eyebrow"><div class="label">II &nbsp;·&nbsp; Professional Philosophy</div><div class="label">Statement</div></div>
+<div style="height:0.85in;"></div>
+<div class="statement" style="color:var(--paper); max-width:6.0in;">
+  The best products don't begin with technology.<br>
+  They begin with <em>noticing a problem that other<br>people have learned to live with.</em>
+</div>
+<div class="hair" style="width:0.62in; margin:0.62in 0 0.44in 0;"></div>
+<div class="cols" style="max-width:6.3in;">
+  <div class="col">
+    <p class="body" style="font-size:10.1pt; line-height:1.60; color:rgba(242,238,227,0.92);">Every product in this portfolio started the same way. Not with a technology I wanted to use, but with a resignation I kept hearing. A contractor who had accepted that evenings belong to paperwork. A homeowner who had accepted that hiring someone is a gamble. A community that had accepted harm is something you address afterwards, if at all.</p>
+  </div>
+  <div class="col">
+    <p class="body" style="font-size:10.1pt; line-height:1.60; color:rgba(242,238,227,0.92);">Resignation is the signal. When people stop complaining about a problem, they have not solved it. They have absorbed it. That absorbed cost is where the real opportunity lives, and it is invisible to anyone looking for opportunities in technology instead of in people.</p>
+    <p class="body" style="font-size:10.1pt; line-height:1.60; color:rgba(242,238,227,0.92);">So the method is simple, if not easy. Notice what people have stopped questioning. Ask whether it has to be that way. Then learn whatever the answer requires.</p>
+  </div>
+</div>
+<div class="folio"><div>Professional Philosophy</div><div>II</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">III &nbsp;·&nbsp; How I Learned to Build</div><div class="label">Journey</div></div>
+<h2 class="title" style="max-width:4.6in;">Six disciplines.<br>One of them formal.</h2>
+<p class="lede" style="max-width:4.9in; margin-top:0.26in;">
+  The degree is the part with a certificate attached. It is not the part that did most of the work.
+</p>
+<div style="margin-top:0.42in;"><div class="step"><div class="step-n">01</div><div class="step-t">Operations</div><div class="step-b"><p class="body" style="font-size:10.1pt; line-height:1.60; font-size:9.9pt;">The foundation, and the longest chapter. Logistics, quality control, accountability, and the discipline of a system that either holds under pressure or does not. Nothing since has taught me more about execution.</p></div></div><div class="step"><div class="step-n">02</div><div class="step-t">Marketing &amp; Positioning</div><div class="step-b"><p class="body" style="font-size:10.1pt; line-height:1.60; font-size:9.9pt;">The formal education. A B.S. in Digital Marketing gave me the language of positioning: how to find the words a person is already using, and meet them there.</p></div></div><div class="step"><div class="step-n">03</div><div class="step-t">Brand Strategy</div><div class="step-b"><p class="body" style="font-size:10.1pt; line-height:1.60; font-size:9.9pt;">Learned independently, because a product nobody recognises is a product nobody remembers, and because trust is communicated long before it is earned.</p></div></div><div class="step"><div class="step-n">04</div><div class="step-t">UX &amp; Product Design</div><div class="step-b"><p class="body" style="font-size:10.1pt; line-height:1.60; font-size:9.9pt;">Learned independently, after noticing how often good intentions produce a bad experience. Clarity is not a visual style. It is a set of decisions about what to remove.</p></div></div><div class="step"><div class="step-n">05</div><div class="step-t">AI-Assisted Workflows</div><div class="step-b"><p class="body" style="font-size:10.1pt; line-height:1.60; font-size:9.9pt;">Learned independently, because leverage matters when the team is small. Used to compress the distance between an idea and a working version of it.</p></div></div><div class="step"><div class="step-n">06</div><div class="step-t">Development</div><div class="step-b"><p class="body" style="font-size:10.1pt; line-height:1.60; font-size:9.9pt;">Learned independently, and last, because at a certain point the only honest way to find out whether an idea works is to build it and see.</p></div></div><div class="rule"></div></div>
+<div class="anchor closer" style="bottom:0.92in;">
+  <p class="small" style="max-width:4.6in;">Five of the six were learned outside a classroom, in the middle of building something that did not work yet. That is the part of the education no transcript records.</p>
+  <div class="label">III</div>
+</div>
+<div class="folio"><div>How I Learned to Build</div><div>III</div></div>
+</div><div class="page dark">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">Seven Entries</div></div>
+<div style="height:1.5in;"></div>
+<div class="label" style="letter-spacing:0.26em;">The question behind every one of them</div>
+<div class="statement" style="color:var(--paper); max-width:6.1in; margin-top:0.34in;">
+  <em>What problem are people accepting<br>that technology could solve better?</em>
+</div>
+<div class="hair" style="width:0.62in; margin:0.62in 0 0.44in 0;"></div>
+<div style="display:flex; gap:0.34in; flex-wrap:wrap; max-width:6.4in;">
+  <div class="label" style="color:rgba(242,238,227,0.90);">01 &nbsp; Walker &amp; Riley</div><div class="label" style="color:rgba(242,238,227,0.90);">02 &nbsp; Blueprint</div><div class="label" style="color:rgba(242,238,227,0.90);">03 &nbsp; SnapQuote AI</div><div class="label" style="color:rgba(242,238,227,0.90);">04 &nbsp; IronBook</div><div class="label" style="color:rgba(242,238,227,0.90);">05 &nbsp; Packless</div><div class="label" style="color:rgba(242,238,227,0.90);">06 &nbsp; Canary</div><div class="label" style="color:rgba(242,238,227,0.90);">07 &nbsp; Justice LenZ</div>
+</div>
+<div class="folio"><div>Innovation Portfolio</div><div>IV</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">01 / 07</div></div>
+<div class="plate-title">
+  <h2>Walker &amp; Riley</h2>
+  <div class="plate-tag">Digital Solutions</div>
+  <div class="plate-lede">The studio. The place all of this is built from.</div>
+</div>
+<div style="margin-top:0.34in;"><div class="plate" style="height:2.42in; padding-top:0.000in;"><img src="assets/walker-riley.png" class="brand-logo"></div></div>
+<div class="caption" style="margin-top:0.26in;">Active &nbsp;·&nbsp; Founder &nbsp;·&nbsp; walkerriley.digital</div>
+<div class="anchor" style="bottom:0.92in;"><div class="qa"><div class="qa-k label label--ink">The problem I noticed</div><div class="qa-v"><p>Good digital work is usually split across specialists who never speak to each other: the strategist, the brand designer, the UX designer, the developer. The seams show in the product, and the person paying for it is the one left holding the pieces.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why it matters</div><div class="qa-v"><p>When positioning, brand, interface, and code are decided by four separate people, no one is accountable for whether the thing actually works for the person using it. Coherence is not a finishing step. It is a structural decision made at the start.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why I built it</div><div class="qa-v"><p>I wanted a place where one point of view could carry a product from the first question to the shipped result, with marketing, branding, UX, and technology treated as one discipline rather than four handoffs.</p></div></div><div class="qa"><div class="qa-k label label--ink">Where it is today</div><div class="qa-v"><p>Active. Walker &amp; Riley Digital Solutions is the studio behind every product in this portfolio, and the environment where each of them is built.</p></div></div><div class="rule"></div></div>
+<div class="folio"><div>Walker &amp; Riley</div><div>Portfolio 01</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">02 / 07</div></div>
+<div class="plate-title">
+  <h2>Blueprint</h2>
+  <div class="plate-tag">Build Your Next Move</div>
+  <div class="plate-lede">A starting point for people rebuilding.</div>
+</div>
+<div style="margin-top:0.34in;"><div class="plate" style="height:2.42in; padding-top:0.000in;"><img src="assets/blueprint.png" class="brand-logo"></div></div>
+<div class="caption" style="margin-top:0.26in;">Live &nbsp;·&nbsp; blueprintnetexas.com</div>
+<div class="anchor" style="bottom:0.92in;"><div class="qa"><div class="qa-k label label--ink">The problem I noticed</div><div class="qa-v"><p>People rebuilding their lives struggle to find information they can trust. What exists is scattered, out of date, written for someone else, or quietly designed to sell something.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why it matters</div><div class="qa-v"><p>At the exact moment a person has the least margin for a wrong turn, the information environment is at its worst. Bad information does not just waste time here. It costs people the momentum they had to work hardest to find.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why I built it</div><div class="qa-v"><p>Because the problem was never a shortage of resources. It was the absence of a trustworthy place to begin. Blueprint exists to help someone take a confident next step rather than a hopeful one.</p></div></div><div class="qa"><div class="qa-k label label--ink">Where it is today</div><div class="qa-v"><p>Live. Built end to end, covering founder, marketing, UX, and brand strategy.</p></div></div><div class="rule"></div></div>
+<div class="folio"><div>Blueprint</div><div>Portfolio 02</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">03 / 07</div></div>
+<div class="plate-title">
+  <h2>SnapQuote AI</h2>
+  <div class="plate-tag">Estimating, without the evening shift</div>
+  <div class="plate-lede">Giving contractors their evenings back.</div>
+</div>
+<div style="margin-top:0.34in;"><div class="plate" style="height:2.42in; padding-top:0.726in;"><img src="assets/snapquote.png" class="brand-logo"></div></div>
+<div class="caption" style="margin-top:0.26in;">Live &nbsp;·&nbsp; snapquote-ai.com</div>
+<div class="anchor" style="bottom:0.92in;"><div class="qa"><div class="qa-k label label--ink">The problem I noticed</div><div class="qa-v"><p>Contractors rewrite the same estimate over and over. The same scope, the same line items, the same explanations, all retyped for every new customer, usually after the real work of the day is already done.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why it matters</div><div class="qa-v"><p>Administrative time is the quietest tax on a small trade business. It is unpaid, invisible on any invoice, and it comes directly out of the hours a contractor would otherwise spend on the work itself, or on not working at all.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why I built it</div><div class="qa-v"><p>Because the repetition was the whole problem, and repetition is precisely what software is for. SnapQuote AI was built to simplify quoting, reduce administrative work, and return that time to the customer and the craft.</p></div></div><div class="qa"><div class="qa-k label label--ink">Where it is today</div><div class="qa-v"><p>Live. A working product in the contractor estimating space, and one of the flagship products of the studio.</p></div></div><div class="rule"></div></div>
+<div class="folio"><div>SnapQuote AI</div><div>Portfolio 03</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">04 / 07</div></div>
+<div class="plate-title">
+  <h2>IronBook</h2>
+  <div class="plate-tag">Trust, established early</div>
+  <div class="plate-lede">Making trust visible before the work begins.</div>
+</div>
+<div style="margin-top:0.34in;"><div class="plate" style="height:2.42in; padding-top:0.479in;"><img src="assets/ironbook.png" class="brand-logo"></div></div>
+<div class="caption" style="margin-top:0.26in;">Live &nbsp;·&nbsp; iron-book.com</div>
+<div class="anchor" style="bottom:0.92in;"><div class="qa"><div class="qa-k label label--ink">The problem I noticed</div><div class="qa-v"><p>Trust is the largest obstacle between a homeowner and a contractor. Both sides carry the risk of the other, and the only evidence available is usually a review written after something has already gone wrong.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why it matters</div><div class="qa-v"><p>When trust cannot be established in advance, everyone pays for it afterwards. The homeowner pays in risk, and the honest contractor pays in the suspicion earned by someone else. Reputation arrives too late to prevent the thing it describes.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why I built it</div><div class="qa-v"><p>To explore how technology can encourage transparency, verification, and accountability before problems occur rather than documenting them once they have.</p></div></div><div class="qa"><div class="qa-k label label--ink">Where it is today</div><div class="qa-v"><p>Live. A flagship Walker &amp; Riley product, and the studio's continuing work on what verifiable trust should look like.</p></div></div><div class="rule"></div></div>
+<div class="folio"><div>IronBook</div><div>Portfolio 04</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">05 / 07</div></div>
+<div class="plate-title">
+  <h2>Packless</h2>
+  <div class="plate-tag">Find Your Pack</div>
+  <div class="plate-lede">Onboarding as the first act of trust.</div>
+</div>
+<div style="margin-top:0.34in;"><div class="plate" style="height:2.42in; padding-top:0.000in;"><img src="assets/packless.png" class="brand-logo"></div></div>
+<div class="caption" style="margin-top:0.26in;">Functional Prototype</div>
+<div class="anchor" style="bottom:0.92in;"><div class="qa"><div class="qa-k label label--ink">The problem I noticed</div><div class="qa-v"><p>Most online communities have no real front door. Onboarding is an afterthought, identity is unverified, and a new member is asked to trust a room full of strangers with nothing to go on.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why it matters</div><div class="qa-v"><p>The tone of a community is set in its first five minutes, not by its rules. Whether people behave well later is largely decided by what the door taught them on the way in.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why I built it</div><div class="qa-v"><p>To explore how intentional design (thoughtful onboarding, identity verification, deliberate trust-building) can encourage healthier communities rather than policing unhealthy ones.</p></div></div><div class="qa"><div class="qa-k label label--ink">Where it is today</div><div class="qa-v"><p>Functional prototype. A working exploration of how much of community health can be designed rather than moderated.</p></div></div><div class="rule"></div></div>
+<div class="folio"><div>Packless</div><div>Portfolio 05</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">06 / 07</div></div>
+<div class="plate-title">
+  <h2>Canary</h2>
+  <div class="plate-tag">Protecting communities before harm begins</div>
+  <div class="plate-lede">Noticing earlier, and carefully.</div>
+</div>
+<div style="margin-top:0.34in;"><div class="plate" style="height:2.42in; padding-top:0.187in;"><img src="assets/canary.png" class="brand-logo"></div></div>
+<div class="caption" style="margin-top:0.26in;">Active Development</div>
+<div class="anchor" style="bottom:0.92in;"><div class="qa"><div class="qa-k label label--ink">The problem I noticed</div><div class="qa-v"><p>Online communities usually recognise harmful behaviour only after someone has already been hurt. Moderation is built to respond, and response is by definition the part that comes too late.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why it matters</div><div class="qa-v"><p>The gap between when a pattern becomes visible and when someone is harmed is the entire opportunity. Closing that gap is worth doing, and worth doing carefully, because a system that watches people is a system that can be misused.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why I built it</div><div class="qa-v"><p>To explore responsible technology that may help identify concerning behavioural patterns earlier and support safer online spaces. The restraint in that sentence is deliberate. Overpromising in this category is its own kind of harm.</p></div></div><div class="qa"><div class="qa-k label label--ink">Where it is today</div><div class="qa-v"><p>Active development. The hardest problem in the portfolio, and the one where being careful matters more than being first.</p></div></div><div class="rule"></div></div>
+<div class="folio"><div>Canary</div><div>Portfolio 06</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IV &nbsp;·&nbsp; Innovation Portfolio</div><div class="label">07 / 07</div></div>
+<div class="plate-title">
+  <h2>Justice LenZ</h2>
+  <div class="plate-tag">Improving Justice Through Transparency</div>
+  <div class="plate-lede">A system people can actually see into.</div>
+</div>
+<div style="margin-top:0.34in;"><div class="plate" style="height:2.42in; padding-top:0.000in;"><img src="assets/justice-lenz.png" class="brand-logo"></div></div>
+<div class="caption" style="margin-top:0.26in;">Active Development</div>
+<div class="anchor" style="bottom:0.92in;"><div class="qa"><div class="qa-k label label--ink">The problem I noticed</div><div class="qa-v"><p>Legal systems are difficult for ordinary people to understand. The information is public in principle and inaccessible in practice, scattered across formats and written in a language that assumes you already know it.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why it matters</div><div class="qa-v"><p>A system that cannot be understood cannot be held accountable by the people it governs. Access to justice begins with access to information about it.</p></div></div><div class="qa"><div class="qa-k label label--ink">Why I built it</div><div class="qa-v"><p>To explore ways technology might improve transparency, accessibility, and public understanding of the justice system.</p></div></div><div class="qa"><div class="qa-k label label--ink">Where it is today</div><div class="qa-v"><p>Active development. A long-horizon project, treated as one.</p></div></div><div class="rule"></div></div>
+<div class="folio"><div>Justice LenZ</div><div>Portfolio 07</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">V &nbsp;·&nbsp; Professional Experience</div><div class="label">Foundation</div></div>
+<h2 class="title" style="max-width:5.0in;">The part that taught me<br>how to finish things.</h2>
+<p class="lede" style="max-width:5.4in; margin-top:0.24in; font-size:11.8pt;">
+  These roles are not a separate story from the products. They are the reason the products get built rather than described. Leadership, logistics, customer communication, and discipline were learned here first and applied everywhere since.
+</p>
+<div style="margin-top:0.30in;"><div class="role">
+  <div class="role-head">
+    <div class="role-org">Cox Concrete Products</div>
+    <div class="label">June 2021 to April 2026</div>
+  </div>
+  <div class="role-title">Assistant Foreman &nbsp;·&nbsp; Shipping &amp; Receiving Coordinator &nbsp;·&nbsp; Quality Control Manager &nbsp;·&nbsp; Mount Pleasant, TX</div>
+  <p class="small">Coordinated shipping, receiving, inventory, quality control, and customer job details across production, yard, warehouse, and sales teams. Led quality inspections, supported safety compliance, trained team members on procedure, and stepped into leadership when coverage or a decision was required. Revitalised the ornamental product line through better organisation, follow-through, and presentation, contributing to approximately 30% revenue growth.</p>
+</div><div class="role">
+  <div class="role-head">
+    <div class="role-org">Dollar General</div>
+    <div class="label">January 2019 to June 2021</div>
+  </div>
+  <div class="role-title">General Manager &nbsp;·&nbsp; Various Locations</div>
+  <p class="small">Ran daily store operations: staffing, scheduling, inventory, customer service, cash controls, merchandising, and store performance. Assisted multiple locations with inventory recovery and operational improvement during high-need periods, while leading teams to meet sales and service goals.</p>
+</div><div class="role">
+  <div class="role-head">
+    <div class="role-org">FedEx Ground</div>
+    <div class="label">April 2017 to December 2019</div>
+  </div>
+  <div class="role-title">Driver &nbsp;·&nbsp; Texarkana, AR</div>
+  <p class="small">Delivered across assigned routes with accuracy, time management, and safe-driving standards, handling high-volume daily workloads with consistent accountability and professional communication.</p>
+</div><div class="role">
+  <div class="role-head">
+    <div class="role-org">Family Dollar</div>
+    <div class="label">June 2015 to February 2017</div>
+  </div>
+  <div class="role-title">Store Manager &nbsp;·&nbsp; Omaha, NE</div>
+  <p class="small">Managed hiring, scheduling, inventory, cash controls, and customer service. Improved team performance and store execution, contributing to approximately 18% revenue growth.</p>
+</div><div class="rule"></div></div>
+<div class="folio"><div>Professional Experience</div><div>V</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">VI &nbsp;·&nbsp; Education</div><div class="label">Full Sail University</div></div>
+<h2 class="title" style="max-width:5.4in;">Bachelor of Science,<br>Digital Marketing.</h2>
+<div class="hair" style="margin:0.34in 0;"></div>
+<div class="cols">
+  <div class="col">
+    <p class="body" style="font-size:10.1pt; line-height:1.60;">The degree is real and it mattered. It gave me the marketing foundation this entire portfolio is built on: positioning, audience, and the discipline of measuring whether a message actually landed rather than assuming it did.</p>
+    <p class="body" style="font-size:10.1pt; line-height:1.60;">It also gave me something less expected. Studying how people are persuaded made me pay closer attention to how people are frustrated. And frustration, it turns out, is where products come from.</p>
+  </div>
+  <div class="col">
+    <p class="body" style="font-size:10.1pt; line-height:1.60;">What the classroom did not cover, I built my way into. Brand strategy, UX, AI-assisted workflows, and software development were learned outside the syllabus and tested inside real products, which is a harder examination than any I have sat.</p>
+    <p class="body" style="font-size:10.1pt; line-height:1.60;">The degree is the foundation. It was never meant to be the ceiling.</p>
+  </div>
+</div>
+<div class="anchor" style="bottom:1.02in;">
+  <div class="cert-row"><div class="cert-k">Institution</div><div class="cert-v">Full Sail University &nbsp;·&nbsp; Winter Park, Florida</div></div>
+  <div class="cert-row"><div class="cert-k">Programme</div><div class="cert-v">Bachelor of Science in Digital Marketing</div></div>
+  <div class="cert-row"><div class="cert-k">Enrolled</div><div class="cert-v">July 2023 to September 2026</div></div>
+  <div class="cert-row"><div class="cert-k">Status</div><div class="cert-v">Final semester in progress &nbsp;·&nbsp; expected graduation September 2026</div></div>
+</div>
+<div class="folio"><div>Education</div><div>VI</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">VII &nbsp;·&nbsp; Certification</div><div class="label">Verified</div></div>
+<h2 class="title" style="max-width:5.2in;">Google Ads<br>Search Certification.</h2>
+<p class="lede" style="max-width:4.9in; margin-top:0.28in;">
+  Issued by Google. Verifiable by certificate ID. Included here because it is a professional credential in the discipline the degree is built on, and because it is the kind of claim that can be checked.
+</p>
+<div style="margin-top:0.54in;">
+  <div class="cert-row" style="border-top:none;"><div class="cert-k">Credential</div><div class="cert-v">Google Ads Search Certification</div></div>
+  <div class="cert-row"><div class="cert-k">Issued to</div><div class="cert-v">Riley Joseph</div></div>
+  <div class="cert-row"><div class="cert-k">Issuing body</div><div class="cert-v">Google</div></div>
+  <div class="cert-row"><div class="cert-k">Issue date</div><div class="cert-v">22 February 2026</div></div>
+  <div class="cert-row"><div class="cert-k">Valid through</div><div class="cert-v">22 February 2027</div></div>
+  <div class="cert-row"><div class="cert-k">Certificate ID</div><div class="cert-v">175142746</div></div>
+  <div class="rule"></div>
+</div>
+<div class="anchor closer" style="bottom:0.92in;">
+  <p class="small" style="max-width:4.6in;">The credential is issued in the name order "Riley Joseph" and is reproduced here exactly as issued, certificate ID included, so that anyone can verify it independently.</p>
+  <div class="label">VII</div>
+</div>
+<div class="folio"><div>Certification</div><div>VII</div></div>
+</div><div class="page dark">
+<div class="eyebrow"><div class="label">VIII &nbsp;·&nbsp; Vision</div><div class="label">Forward</div></div>
+<div style="height:0.70in;"></div>
+<div class="statement" style="color:var(--paper); max-width:6.0in;">
+  The next problem is already out there,<br>
+  <em>being quietly tolerated by someone<br>who assumes that is just how it works.</em>
+</div>
+<div class="hair" style="width:0.62in; margin:0.62in 0 0.44in 0;"></div>
+<div class="cols" style="max-width:6.3in;">
+  <div class="col">
+    <p class="body" style="font-size:10.1pt; line-height:1.60; color:rgba(242,238,227,0.92);">I am not trying to build the largest studio. I am trying to build one with an unusually high standard for what counts as a problem worth solving, and an unusually honest account of what has actually been built.</p>
+    <p class="body" style="font-size:10.1pt; line-height:1.60; color:rgba(242,238,227,0.92);">Some of the work in this document is live. Some is a prototype. Some is early and difficult, and is described that way on purpose.</p>
+  </div>
+  <div class="col">
+    <p class="body" style="font-size:10.1pt; line-height:1.60; color:rgba(242,238,227,0.92);">What I want next is the same thing that produced all of it: proximity to real problems, and the room to learn whatever solving them requires. That is true whether the next chapter is another product under Walker &amp; Riley or a team where the same instinct is useful.</p>
+    <p class="body" style="font-size:10.1pt; line-height:1.60; color:rgba(242,238,227,0.92);">The method does not change. Notice. Question. Learn. Build.</p>
+  </div>
+</div>
+<div class="folio"><div>Vision</div><div>VIII</div></div>
+</div><div class="page">
+<div class="eyebrow"><div class="label">IX &nbsp;·&nbsp; Contact</div><div class="label">Direct</div></div>
+<div style="height:0.45in;"></div>
+<h2 class="title" style="max-width:5.0in;">Let's talk about<br>the next problem.</h2>
+<div class="hair" style="margin:0.36in 0 0.46in 0;"></div>
+<div class="cols" style="gap:0.62in;">
+  <div class="col">
+    <div class="contact-row" style="border-top:none;"><div class="contact-k label label--ink">Email</div><div class="contact-v">joeriley235@icloud.com</div></div>
+    <div class="contact-row"><div class="contact-k label label--ink">Telephone</div><div class="contact-v">903·563·4272</div></div>
+    <div class="contact-row"><div class="contact-k label label--ink">Based in</div><div class="contact-v">Mount Pleasant, Texas</div></div>
+    <div class="contact-row"><div class="contact-k label label--ink">Studio</div><div class="contact-v">walkerriley.digital</div></div>
+    <div class="contact-row"><div class="contact-k label label--ink">Portfolio</div><div class="contact-v">josephriley.myportfolio.com</div></div>
+    <div class="contact-row"><div class="contact-k label label--ink">LinkedIn</div><div class="contact-v">linkedin.com/in/joseph-riley-3a656a30b</div></div>
+    <div class="rule"></div>
+  </div>
+  <div style="width:1.35in; flex:none; text-align:center;">
+    <img src="assets/qr-wr.png" style="width:1.20in; height:1.20in; display:block; object-fit:contain;">
+    <div class="label" style="margin-top:0.12in; font-size:6.2pt; line-height:1.7;">Walker &amp; Riley<br>Digital</div>
+  </div>
+</div>
+<div class="anchor" style="bottom:1.02in;">
+  <div class="closer">
+    <div>
+      <div class="label label--ink" style="letter-spacing:0.24em;">Joseph Michael Riley</div>
+      <div class="label" style="margin-top:0.10in;">Walker &amp; Riley Digital Solutions</div>
+    </div>
+    <div style="text-align:right;"><img src="assets/walker-riley.png" class="brand-logo" style="width:0.95in;"></div>
+  </div>
+</div>
+<div class="folio"><div>Contact</div><div>IX</div></div>
+</div></body></html>
