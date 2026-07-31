@@ -34,10 +34,10 @@ const PRODUCTS: Product[] = [
     problem: "Buyers can't tell a good operator from a good marketer.",
   },
   {
-    name: "Custom Apps",
-    what: "Software shaped around how your team already works.",
-    when: "Spreadsheets and generic tools are holding the business together by hand.",
-    problem: "A manual process that doesn't scale past the founder.",
+    name: "Blueprint",
+    what: "A guided reentry system that turns a fresh start into clear, practical next steps.",
+    when: "Someone needs one place to organize employment, housing, education, documents, and support after incarceration.",
+    problem: "Critical reentry resources are scattered, difficult to navigate, and easy to lose track of.",
   },
   {
     name: "Direction Systems",
