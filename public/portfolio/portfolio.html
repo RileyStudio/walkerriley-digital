@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph Riley | Portfolio of Work</title>
+  <meta name="description" content="Joseph Riley's portfolio across digital marketing, product strategy, UX, branding, and Walker & Riley Labs builds.">
+  <style>
+    :root { --ink:#15140f; --paper:#f2eee3; --orange:#e2622a; --muted:#625e53; --rule:rgba(21,20,15,.18); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Georgia, 'Times New Roman', serif; line-height:1.65; }
+    a { color:inherit; }
+    .shell { width:min(1120px, calc(100% - 40px)); margin:auto; }
+    header { padding:26px 0; border-bottom:1px solid var(--rule); position:sticky; top:0; background:rgba(242,238,227,.95); backdrop-filter:blur(8px); z-index:10; }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:22px; }
+    .brand { font-family:Arial,sans-serif; font-weight:800; letter-spacing:.08em; text-transform:uppercase; font-size:.82rem; text-decoration:none; }
+    .links { display:flex; flex-wrap:wrap; gap:18px; font-family:Arial,sans-serif; font-size:.74rem; text-transform:uppercase; letter-spacing:.08em; }
+    .links a { text-decoration:none; }
+    .hero { padding:110px 0 90px; border-bottom:1px solid var(--rule); }
+    .eyebrow { font-family:Arial,sans-serif; color:var(--orange); text-transform:uppercase; letter-spacing:.16em; font-size:.72rem; font-weight:700; }
+    h1,h2,h3 { margin:0; line-height:1.08; }
+    h1 { font-family:Arial,sans-serif; font-size:clamp(3.2rem,9vw,7.8rem); letter-spacing:-.06em; max-width:900px; }
+    .hero p { font-size:clamp(1.18rem,2.3vw,1.65rem); max-width:760px; color:#373329; margin:32px 0 0; }
+    .hero-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:34px; }
+    .button { display:inline-block; background:var(--ink); color:var(--paper); padding:13px 20px; text-decoration:none; border:1px solid var(--ink); font-family:Arial,sans-serif; font-weight:700; border-radius:3px; }
+    .button.alt { background:transparent; color:var(--ink); }
+    section { padding:88px 0; border-bottom:1px solid var(--rule); }
+    .section-head { display:grid; grid-template-columns:180px 1fr; gap:40px; margin-bottom:45px; }
+    .section-head h2 { font-family:Arial,sans-serif; font-size:clamp(2rem,5vw,4.2rem); letter-spacing:-.045em; }
+    .section-head p { max-width:700px; color:var(--muted); margin:18px 0 0; font-size:1.08rem; }
+    .about-copy { max-width:760px; margin:0 auto; text-align:center; font-size:1.2rem; }
+    .about-copy p + p { margin-top:1.25rem; }
+    .quote { font-size:clamp(1.6rem,3.5vw,2.8rem); line-height:1.3; margin:55px auto 0; max-width:900px; text-align:center; font-style:italic; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .card { border:1px solid var(--rule); padding:28px; background:rgba(255,255,255,.24); display:flex; flex-direction:column; min-height:310px; }
+    .card-top { display:flex; justify-content:space-between; gap:14px; font-family:Arial,sans-serif; font-size:.67rem; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); }
+    .card h3 { font-family:Arial,sans-serif; font-size:1.75rem; margin-top:30px; letter-spacing:-.035em; }
+    .card p { color:#403b30; margin:18px 0; }
+    .card .status { margin-top:auto; padding-top:20px; border-top:1px solid var(--rule); font-family:Arial,sans-serif; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+    .card a { margin-top:18px; font-family:Arial,sans-serif; font-weight:700; }
+    .process { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--rule); border:1px solid var(--rule); }
+    .step { background:var(--paper); padding:28px 24px; min-height:220px; }
+    .step b { color:var(--orange); font-family:Arial,sans-serif; }
+    .step h3 { font-family:Arial,sans-serif; margin:26px 0 12px; }
+    .timeline article { display:grid; grid-template-columns:190px 1fr; gap:35px; padding:26px 0; border-top:1px solid var(--rule); }
+    .timeline time { font-family:Arial,sans-serif; font-size:.78rem; color:var(--muted); }
+    .timeline h3 { font-family:Arial,sans-serif; font-size:1.35rem; }
+    .timeline p { color:#403b30; max-width:720px; }
+    .contact { background:var(--ink); color:var(--paper); }
+    .contact .section-head p { color:rgba(242,238,227,.72); }
+    .contact-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .contact-item { border-top:1px solid rgba(242,238,227,.22); padding:18px 0; }
+    .contact-item span { display:block; color:rgba(242,238,227,.55); font-family:Arial,sans-serif; font-size:.7rem; text-transform:uppercase; letter-spacing:.12em; }
+    .contact-item a,.contact-item strong { display:block; margin-top:7px; font-size:1.18rem; }
+    footer { padding:28px 0; background:var(--ink); color:rgba(242,238,227,.58); font-family:Arial,sans-serif; font-size:.75rem; }
+    @media(max-width:760px){ .links{display:none}.hero{padding:80px 0 65px}.section-head{grid-template-columns:1fr;gap:10px}.grid{grid-template-columns:1fr}.process{grid-template-columns:1fr}.timeline article{grid-template-columns:1fr;gap:8px}.contact-grid{grid-template-columns:1fr}section{padding:65px 0}.card{min-height:0} }
+  </style>
+</head>
+<body>
+<header><div class="shell"><nav><a class="brand" href="https://walkerriley.digital">Walker &amp; Riley Labs</a><div class="links"><a href="#about">About</a><a href="#builds">Labs / Builds</a><a href="#process">Process</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+  <section class="hero"><div class="shell"><div class="eyebrow">Portfolio of Work · Volume One · 2026</div><h1>Joseph Riley</h1><p>Digital marketing graduate, product builder, and co-founder of Walker &amp; Riley. I turn real problems into practical digital systems through research, strategy, UX, branding, and AI-assisted development.</p><div class="hero-actions"><a class="button" href="#builds">Explore the builds</a><a class="button alt" href="https://walkerriley.digital">Visit Walker &amp; Riley</a></div></div></section>
+
+  <section id="about"><div class="shell"><div class="section-head"><div class="eyebrow">01 · About</div><div><h2>Curiosity became a working method.</h2></div></div><div class="about-copy"><p>I grew up in East Texas and learned early that the most useful education is not always delivered in a classroom. Dyslexia taught me to slow down, look at information from another angle, and build my own path toward understanding.</p><p>Mentors, work, school, my fiancé, and the people who trusted me with their problems shaped the way I build today. I listen first, locate the friction, learn whatever the problem requires, and make the next step clearer.</p></div><div class="quote">Every person knows something I do not. Every problem teaches something I need. My responsibility is to listen long enough to learn the difference.</div></div></section>
+
+  <section id="builds"><div class="shell"><div class="section-head"><div class="eyebrow">02 · Labs / Builds</div><div><h2>Products built around problems worth solving.</h2><p>Blueprint is presented here as a Walker &amp; Riley Labs build, alongside SnapQuote AI, IronBook, Packless, Canary, and Justice LenZ.</p></div></div><div class="grid">
+    <article class="card"><div class="card-top"><span>Reentry and Opportunity</span><span>Labs Build</span></div><h3>Blueprint</h3><p>A guided reentry system helping people organize employment, housing, education, documents, resources, and practical next steps after incarceration.</p><div class="status">Walker &amp; Riley Labs · Pilot and validation</div><a href="https://blueprintnetexas.com">Explore Blueprint</a></article>
+    <article class="card"><div class="card-top"><span>Contractor Technology</span><span>Prototype</span></div><h3>SnapQuote AI</h3><p>A field-to-quote workflow that turns job notes, photographs, voice input, and pricing rules into structured professional estimate drafts.</p><div class="status">Working product · Contractor pilots</div><a href="https://snapquote-ai.com">Open SnapQuote AI</a></article>
+    <article class="card"><div class="card-top"><span>Trust Infrastructure</span><span>Validation</span></div><h3>IronBook</h3><p>A shared project record designed to improve trust, documentation, progress visibility, and accountability between contractors and customers.</p><div class="status">Research and validation</div><a href="https://iron-book.com">Open IronBook</a></article>
+    <article class="card"><div class="card-top"><span>Adult Community Technology</span><span>Development</span></div><h3>Packless</h3><p>A safety-minded platform for verified adults seeking community, friendship, local discovery, and more intentional connections.</p><div class="status">Active product development</div><a href="https://walkerriley.digital/packless">View the Packless case study</a></article>
+    <article class="card"><div class="card-top"><span>Online Community Safety</span><span>Framework</span></div><h3>Canary</h3><p>A community protection concept designed to help moderators recognize grooming patterns, escalating risk, and harmful behavior earlier.</p><div class="status">Safety framework and concept</div><a href="mailto:hello@walkerriley.digital?subject=Canary%20Project%20Interest">Request the project brief</a></article>
+    <article class="card"><div class="card-top"><span>Justice Transparency</span><span>Research</span></div><h3>Justice LenZ</h3><p>A nonpartisan transparency framework for organizing public justice information into clearer records, patterns, and questions people can understand.</p><div class="status">Research and framework</div><a href="mailto:hello@walkerriley.digital?subject=Justice%20LenZ%20Project%20Interest">Request the project brief</a></article>
+  </div></div></section>
+
+  <section id="process"><div class="shell"><div class="section-head"><div class="eyebrow">03 · Process</div><div><h2>Notice. Question. Learn. Build.</h2><p>The process changes shape for each project, but the sequence remains grounded in the same four movements.</p></div></div><div class="process"><div class="step"><b>01</b><h3>Notice</h3><p>Find the friction people have quietly accepted as normal.</p></div><div class="step"><b>02</b><h3>Question</h3><p>Separate the visible symptom from the problem underneath it.</p></div><div class="step"><b>03</b><h3>Learn</h3><p>Research the people, risks, workflows, language, and constraints.</p></div><div class="step"><b>04</b><h3>Build</h3><p>Turn the clearest direction into something testable and useful.</p></div></div></div></section>
+
+  <section id="experience"><div class="shell"><div class="section-head"><div class="eyebrow">04 · Experience</div><div><h2>Operations built the foundation.</h2><p>Leadership, logistics, quality control, customer communication, and accountability came before the software. They still shape every product decision.</p></div></div><div class="timeline"><article><time>2021 to 2026</time><div><h3>Cox Concrete Products</h3><p>Shipping and receiving, inventory, quality control, sales support, team coordination, procedure training, and operational leadership across production and customer workflows.</p></div></article><article><time>2019 to 2021</time><div><h3>Dollar General · General Manager</h3><p>Managed staffing, scheduling, inventory, merchandising, customer service, cash controls, and store performance while supporting multiple locations during high-need periods.</p></div></article><article><time>2017 to 2019</time><div><h3>FedEx Ground · Driver</h3><p>Managed high-volume routes with accuracy, safety, time discipline, and professional customer communication.</p></div></article><article><time>2015 to 2017</time><div><h3>Family Dollar · Store Manager</h3><p>Led hiring, scheduling, inventory, cash controls, customer service, and store execution.</p></div></article></div></div></section>
+
+  <section><div class="shell"><div class="section-head"><div class="eyebrow">05 · Education</div><div><h2>Bachelor of Science, Digital Marketing.</h2><p>Full Sail University. Graduation expected September 2026. Google Ads Search Certification, valid through February 2027.</p></div></div></div></section>
+
+  <section class="contact" id="contact"><div class="shell"><div class="section-head"><div class="eyebrow">06 · Contact</div><div><h2>Let's talk about the next problem.</h2><p>Available for digital marketing, product, UX-adjacent, customer experience, operations, and innovation-focused opportunities.</p></div></div><div class="contact-grid"><div class="contact-item"><span>Email</span><a href="mailto:joeriley235@icloud.com">joeriley235@icloud.com</a></div><div class="contact-item"><span>Telephone</span><a href="tel:+19035634272">903-563-4272</a></div><div class="contact-item"><span>Studio</span><a href="https://walkerriley.digital">walkerriley.digital</a></div><div class="contact-item"><span>LinkedIn</span><a href="https://linkedin.com/in/joseph-riley-3a656a30b">Joseph Riley on LinkedIn</a></div></div></div></section>
+</main>
+<footer><div class="shell">Joseph Michael Riley · Walker &amp; Riley Labs · Mount Pleasant, Texas</div></footer>
+</body>
+</html>
