@@ -34,14 +34,15 @@ const PROJECTS: InnovationProject[] = [
     href: "mailto:hello@walkerriley.digital?subject=Canary%20Project%20Interest",
   },
   {
-    name: "Blueprint Reentry",
+    name: "Blueprint",
     category: "Reentry and Opportunity",
-    status: "Concept validation",
+    status: "Walker & Riley Labs build",
     summary:
-      "A guided reentry platform connecting people with employment, housing, education, documents, and practical next steps after incarceration.",
-    need: "Seeking reentry organizations, workforce partners, lived-experience advisors, and social-impact investors.",
-    action: "Request the project brief",
-    href: "mailto:hello@walkerriley.digital?subject=Blueprint%20Reentry%20Project%20Interest",
+      "A Walker & Riley Labs reentry platform that helps people organize employment, housing, education, documents, and practical next steps after incarceration.",
+    need: "Seeking reentry organizations, workforce partners, lived-experience advisors, pilot users, and social-impact investors.",
+    action: "Explore Blueprint",
+    href: "https://blueprintnetexas.com",
+    external: true,
   },
   {
     name: "Justice LenZ",
@@ -95,15 +96,15 @@ export default function InnovationLab({ stage, partial }: InnovationLabProps) {
       />
       <div className={`container module-body ${stage === "ready" ? "module-body--active" : "module-body--pending"}`}>
         <div className="innovation-lab__hero panel-texture">
-          <span className="innovation-lab__eyebrow mono">WALKER &amp; RILEY INNOVATION LAB</span>
-          <h2>Find a project you believe should exist.</h2>
+          <span className="innovation-lab__eyebrow mono">WALKER &amp; RILEY LABS</span>
+          <h2>Explore what Walker &amp; Riley Labs is building.</h2>
           <p>
-            We identify real problems wherever they appear, then shape practical digital systems around the people living with them.
-            Some concepts already have working prototypes. Others begin as researched frameworks and are looking for the right
-            collaborators, advisors, pilot partners, or investors to help move them forward.
+            Walker &amp; Riley Labs is where researched ideas become practical digital systems. Each build starts with a real problem,
+            the people living with it, and a clear path from concept to working product. Some builds are already live. Others are
+            opening their doors to collaborators, advisors, pilot partners, and investors.
           </p>
           <p className="innovation-lab__statement">
-            This is not a shelf of unfinished ideas. It is an open invitation to help build the right solution with the right people.
+            Blueprint, SnapQuote AI, IronBook, Packless, Canary, and Justice LenZ are all part of the same studio: focused builds created to solve problems that deserve better tools.
           </p>
           <div className="innovation-lab__hero-actions">
             <a className="btn btn--primary" href="#lab-projects">Explore the projects</a>
