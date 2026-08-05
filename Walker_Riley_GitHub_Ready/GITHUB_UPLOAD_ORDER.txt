@@ -1,0 +1,46 @@
+WALKER & RILEY — GITHUB UPLOAD ORDER
+
+BEST METHOD: upload the contents of this folder to the ROOT of your GitHub repository.
+Do NOT upload the outer Walker_Riley_GitHub_Ready folder itself.
+
+1. Upload root configuration files first:
+   .gitignore
+   package.json
+   package-lock.json
+   vite.config.ts
+   tsconfig.json
+   tsconfig.app.json
+   tsconfig.node.json
+   netlify.toml
+   index.html
+   .oxlintrc.json
+
+2. Upload the complete src folder.
+   This contains App.tsx, CareerPage.tsx, career.css, and all existing components.
+
+3. Upload the complete public folder.
+   This contains the portfolio page, career video, resume, Six Sigma PDF, poster image, logos, and redirects.
+
+4. Upload the complete netlify folder.
+   This contains the existing Netlify function.
+
+5. Upload README.md and INTEGRATION_CHANGELOG.md last.
+
+After upload, confirm these exact paths exist in GitHub:
+   /src/components/CareerPage.tsx
+   /src/career.css
+   /public/career/intro.mp4
+   /public/career/Joseph_Riley_Resume.pdf
+   /public/career/Six_Sigma_White_Belt.pdf
+   /public/portfolio/index.html
+   /netlify/functions/snapquote-demo.ts
+
+Netlify build settings:
+   Build command: npm run build
+   Publish directory: dist
+
+Expected routes after deployment:
+   /career
+   /professional-profile
+   /joseph-riley
+   /portfolio/

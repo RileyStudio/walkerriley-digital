@@ -1,0 +1,156 @@
+/* ============================================================
+   WALKER & RILEY CONSOLE , design tokens
+   ============================================================ */
+:root {
+  /* color */
+  --bg-base: #15140f;       /* page background , warm dark */
+  --bg-void: #070a10;       /* recessed panels , demo output, ledger */
+  --bg-panel: #1b1a14;      /* raised panel surface */
+  --ink: #f2eee3;           /* primary text */
+  --ink-dim: #b8b3a4;       /* secondary text */
+  --ink-faint: #6f6b5e;     /* tertiary / disabled */
+  --accent: #e2622a;        /* orange , the only warm signal color */
+  --accent-soft: #f0925f;   /* hover / lighter orange */
+  --accent-dim: #4a2615;    /* low-key orange, borders/fills */
+  --ok: #6fae6a;            /* operational status green, used sparingly */
+  --line: rgba(242, 238, 227, 0.1);
+  --line-strong: rgba(242, 238, 227, 0.18);
+
+  /* type */
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+
+  --container: 1180px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-base);
+  background-image: linear-gradient(rgba(242, 238, 227, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242, 238, 227, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ---- status light primitive ---- */
+.status-light {
+  --light-color: var(--ok);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--light-color);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--light-color) 60%, transparent);
+  flex-shrink: 0;
+  animation: pulse-light 3.2s ease-in-out infinite;
+}
+
+@keyframes pulse-light {
+  0%, 100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--light-color) 45%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--light-color) 0%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-light {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  .cursor::after {
+    animation: none;
+  }
+}
+
+/* ---- subtle panel grain, very low opacity ---- */
+.panel-texture {
+  position: relative;
+}
+.panel-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(242, 238, 227, 0.035) 1px, transparent 1px);
+  background-size: 3px 3px;
+  opacity: 0.5;
+}
+
+/* ---- blinking cursor for terminal-style copy ---- */
+.cursor::after {
+  content: "_";
+  color: var(--accent);
+  animation: blink 1.1s step-end infinite;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="128x128" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Walker & Riley Digital Solutions , a studio that runs its own systems live, in public." />
+    <title>Walker & Riley , Console</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!--
+      Netlify Forms only registers a form's schema by scanning the static,
+      built HTML for a <form> tag with the matching name and data-netlify
+      attribute , it does not see forms that only exist in React's runtime
+      DOM. This hidden replica is what makes "direction-intake" show up in
+      the Netlify dashboard at all; the actual visible form in
+      DirectionIntake.tsx submits via fetch() to "/" with the same field
+      names. Keep the field names in sync if either one changes.
+    -->
+    <form name="direction-intake" data-netlify="true" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <textarea name="what_are_you_trying_to_build_or_fix"></textarea>
+      <textarea name="what_do_you_already_have"></textarea>
+      <input type="text" name="help_type" />
+      <input type="text" name="timeline" />
+      <input type="text" name="budget_comfort" />
+      <textarea name="notes"></textarea>
+    </form>
+  </body>
+</html>

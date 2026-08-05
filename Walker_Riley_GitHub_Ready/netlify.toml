@@ -1,0 +1,23 @@
+# Netlify build configuration for the Walker & Riley Console.
+#
+# Required environment variable (set in Netlify dashboard, Site settings >
+# Environment variables , never in a .env shipped to the client):
+#   OPENAI_API_KEY=your_openai_api_key_here
+#
+# See README.md for the full setup walkthrough (functions, forms, and email
+# notifications).
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# SPA fallback , client-side routing (such as it is, this is a single page)
+# shouldn't 404 on a hard refresh of an anchor route.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
